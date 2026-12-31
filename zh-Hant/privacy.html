@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>豆罐 隱私政策</title>
+<style>
+:root{--bg:#FFF8E1;--card:#FFFFFF;--ink:#3F0D3C;--ink2:#7B5E74;--ink3:#B8A3B0;--accent:#9A4ACF;--accentSoft:#EFE0FA;--chip:#FBF0D2;--line:rgba(63,13,60,.08)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Yuanti SC","PingFang SC",-apple-system,"Hiragino Sans GB","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.8;-webkit-font-smoothing:antialiased}
+.wrap{max-width:720px;margin:0 auto;padding:20px 16px 48px}
+.hero{background:var(--card);border-radius:24px;padding:20px 18px 18px;box-shadow:0 2px 0 var(--line)}
+.beads{display:flex;gap:6px;margin-bottom:10px}
+.beads i{width:14px;height:14px;border-radius:50%;display:inline-block;box-shadow:inset 0 0 0 3px rgba(255,255,255,.55),inset 0 -2px 0 rgba(0,0,0,.08)}
+h1{font-size:24px;line-height:1.3;margin:0 0 4px}
+.meta{color:var(--ink2);font-size:13px;margin:0}
+section{background:var(--card);border-radius:20px;padding:14px 16px 6px;margin-top:12px;box-shadow:0 2px 0 var(--line)}
+h2{font-size:17px;margin:0 0 6px;display:flex;align-items:center;gap:8px}
+h2::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--accent);box-shadow:inset 0 0 0 2.5px rgba(255,255,255,.6);flex:none}
+p,li{margin:0 0 10px}
+ul{padding-left:20px;margin:0 0 4px}
+a{color:var(--accent);text-decoration:none;font-weight:600}
+.faq{padding:10px 0;border-top:1px solid var(--line)}
+.faq:first-of-type{border-top:none;padding-top:2px}
+.faq b{display:block;margin-bottom:2px}
+.faq p{margin:0}
+nav.links{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:20px}
+nav.links a{background:var(--accentSoft);color:var(--accent);border-radius:999px;padding:6px 14px;font-size:14px}
+footer{text-align:center;color:var(--ink3);font-size:13px;margin-top:16px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+<div class="beads" aria-hidden="true"><i style="background:#FC7C9D"></i><i style="background:#FEDF10"></i><i style="background:#3EB4FB"></i><i style="background:#9BD63A"></i><i style="background:#9A4ACF"></i></div>
+<h1>隱私政策</h1>
+<p class="meta">豆罐 - 拼豆圖紙生成器</p>
+<p class="meta">更新日期：2026 年 12 月 31 日</p>
+</header>
+
+<section>
+<p style="margin-top:0">豆罐（下稱「本 App」）由開發者 Zz 提供。我們儘量少收集資料：不登入也能使用大部分功能，作品預設只儲存在你的手機上。本政策說明本 App 會處理哪些資料、用來做什麼。</p>
+</section>
+
+<section>
+<h2>1. 儲存在手機上的資料</h2>
+<p>你的作品、匯入的照片、生成的拼豆圖紙和編輯記錄都儲存在你的手機上，我們的伺服器不會儲存它們。照片轉拼豆圖紙、畫素編輯、空白畫布、豆量清單和 PDF 匯出都在手機本地完成。</p>
+<p>刪除 App 會清除這些本地資料（已同步到 iCloud 的副本除外）。</p>
+<p>如果你開通了「豆罐 Pro 終身版」並開啟「iCloud 同步」，作品還會同步儲存到你自己的 iCloud 帳號（Apple CloudKit 私有資料庫）。這些資料存放在你的 iCloud 空間裡，只有登入同一個 Apple 帳號的裝置能存取，我們無法查看、讀取或刪除，也不會把它們上傳到我們的伺服器。你可以隨時在「設定 › iCloud 同步」中關閉同步；如需刪除 iCloud 中的副本，可以在 iPhone「設定 › Apple 帳號 › iCloud › 管理儲存空間」中刪除豆罐的資料。</p>
+</section>
+
+<section>
+<h2>2. 裝置標識與防濫用</h2>
+<p>為了記錄未登入時的積分、防止刷取贈送積分和濫用服務，本 App 會使用以下資訊：</p>
+<ul>
+<li><b>裝置標識：</b>基於 iOS 的 identifierForVendor 生成的匿名標識，儲存在鑰匙串中，刪除並重新安裝 App 後仍會保留。它不包含你的姓名、郵箱或 Apple ID。</li>
+<li><b>Apple DeviceCheck 與 App Attest：</b>用來確認請求來自真實的 App 和裝置，並判斷這臺裝置是否已經領過新使用者贈送積分。</li>
+<li><b>網路地址（IP）：</b>伺服器按 IP 限制請求頻率和每日次數。儲存時會對 IP 做加鹽雜湊，另外只保留粗略的網段字首（IPv4 保留前三段，IPv6 保留 /48 字首），用於發現批次註冊等濫用行為。</li>
+</ul>
+</section>
+
+<section>
+<h2>3. 透過 Apple 登入</h2>
+<p>使用「AI 風格化」需要透過 Apple 登入。登入時 Apple 會向我們提供一個使用者標識，我們只儲存它的雜湊值，不儲存你的姓名；如果你選擇隱藏郵箱，我們也拿不到你的真實郵箱。</p>
+<p>登入後，伺服器會儲存：這個雜湊後的使用者標識、積分餘額（贈送積分和已購積分）、積分變動和使用記錄（例如購買、消耗、退款、AI 轉換成功或失敗及所用風格）、與帳號關聯的裝置標識和 IP 雜湊，以及購買交易編號（用於防止重複加積分和處理退款）。</p>
+<p>未登入時，這臺裝置上已有的積分記錄在上面的裝置標識上；登入後會合併到你的 Apple 帳號。</p>
+</section>
+
+<section>
+<h2>4. AI 風格化與照片</h2>
+<p>只有當你主動使用「AI 風格化」時，所選照片才會上傳到我們的伺服器（beadjar-api.zonezs123.workers.dev，執行在 Cloudflare 上）。伺服器把照片交給第三方 AI 服務提供商處理，再把生成結果返回給你。</p>
+<ul>
+<li>上傳的照片只暫存在伺服器上，轉換結束（成功或失敗）後立即刪除。</li>
+<li>生成結果儲存在伺服器上，直到 App 確認已儲存；如果 App 一直沒有確認，最長保留 24 小時後自動刪除。</li>
+<li>伺服器會記錄每次轉換的風格、所用模型、耗時和成功或失敗，不記錄照片內容。</li>
+</ul>
+<p>AI 風格化的結果會標註「AI 生成」。如果某個生成結果不當或侵犯了他人權利，可以在結果上點「舉報此結果」告訴我們，我們會儲存舉報原因、生成任務編號、帳號和裝置標識以及舉報時間，用於稽核處理，不會另外儲存圖片本身。</p>
+<p>第三方 AI 服務提供商對其服務中資料的處理遵循其相關條款和隱私政策。請不要上傳你不希望交給 AI 服務處理的照片。</p>
+</section>
+
+<section>
+<h2>5. 購買</h2>
+<p>積分包透過 Apple App 內購買付款，付款由 Apple 處理，我們不會獲得你的銀行卡資訊。購買結果會透過 RevenueCat 同步給我們的伺服器，用於給對應帳號增加積分；Apple 批准退款後，伺服器會扣回相應積分。RevenueCat 會處理購買相關的交易資訊和帳號標識。</p>
+<p>「豆罐 Pro 終身版」是一次性的非消耗型購買，購買記錄由 Apple 和 RevenueCat 儲存，只用於確認 Pro 已解鎖和恢復購買。</p>
+</section>
+
+<section>
+<h2>6. 廣告與追蹤</h2>
+<p>App 內無廣告，也沒有接入任何廣告 SDK。本 App 不會彈出追蹤授權請求，也不會跨 App 或網站追蹤你。</p>
+</section>
+
+<section>
+<h2>7. 通知</h2>
+<p>「今日豆板」每日提醒和「生成完成」提醒都需要你允許通知，你可以隨時在系統設定或 App 設定中關閉。</p>
+<ul>
+<li>「今日豆板」每日提醒在手機本地安排。</li>
+<li>AI 風格化在後臺生成，完成後 App 會提醒你。為了在 App 退到後臺時也能通知你，App 會把 Apple 推送令牌（APNs token）傳送到我們的伺服器，與你的帳號和裝置標識關聯儲存。目前後臺完成提醒由手機本地通知發出；啟用 Apple 推送後，伺服器會用這個令牌傳送完成通知。</li>
+</ul>
+</section>
+
+<section>
+<h2>8. 資料分享</h2>
+<p>我們不出售你的資料。資料只會提供給實現功能所必需的服務方（Cloudflare、第三方 AI 服務提供商、RevenueCat、Apple），或在法律要求時提供。</p>
+</section>
+
+<section>
+<h2>9. 刪除帳號與資料</h2>
+<p>你可以在 App 的「設定 › 帳號」中刪除帳號。刪除後，伺服器上的帳號、雜湊後的 Apple 使用者標識、積分餘額、積分變動和使用記錄、帳號與裝置和 IP 的關聯會被永久刪除，無法恢復。手機上的作品和你 iCloud 中的同步副本不受影響。</p>
+<p>為防止透過「刪除帳號再重新註冊」重複領取新使用者贈送積分，伺服器會保留這臺裝置「已領取過贈送積分」的標記（以及 DeviceCheck 中的相應標記）。這個標記不包含你的身份資訊。</p>
+</section>
+
+<section>
+<h2>10. 兒童</h2>
+<p>本 App 不要求提供姓名等個人資訊，也不會有意收集兒童的個人資訊。未成年人購買積分應取得監護人同意。</p>
+</section>
+
+<section>
+<h2>11. 歐洲經濟區、英國和瑞士使用者</h2>
+<p>如果你位於歐洲經濟區、英國或瑞士，除本政策其他條款外，以下說明同樣適用於你。</p>
+<ul>
+<li><b>資料控制者：</b>本 App 個人資料的控制者是開發者 Zz。有關隱私的問題或請求，請發郵件到 <a href="mailto:zonezs123@gmail.com">zonezs123@gmail.com</a>。</li>
+<li><b>處理的法律依據：</b>處理購買和積分（包括購買記錄、積分餘額和變動記錄）是為了履行我們與你之間的購買和使用約定；裝置標識、DeviceCheck、App Attest 和 IP 雜湊等防濫用檢查，基於我們防止刷取贈送積分、保護服務安全的正當利益；只有在你同意後，AI 風格化才會上傳你選擇的照片，你可以不同意，這不影響其他功能的使用。</li>
+<li><b>跨境傳輸：</b>我們的伺服器、雲基礎設施和第三方 AI 服務提供商可能位於你所在國家或地區以外。資料傳輸到這些地方時，我們會依靠服務方提供的適當保障措施（例如歐盟委員會的標準合同條款或充分性認定）來保護你的資料。</li>
+<li><b>儲存期限：</b>上傳的照片在轉換結束後立即刪除，生成結果最長保留 24 小時；帳號和積分記錄儲存到你刪除帳號為止；防濫用所需的裝置標記會在帳號刪除後繼續保留，但不包含你的身份資訊。舉報記錄的儲存見下文。</li>
+<li><b>你的權利：</b>你可以要求查閱、更正你的個人資料，要求刪除（可以在 App 的「設定 › 帳號」中刪除帳號，也可以發郵件給我們）、限制處理，或要求以可攜帶的格式獲取你提供的資料；對於基於正當利益的處理，你可以提出反對。我們會在法律規定的期限內回覆。</li>
+<li><b>投訴：</b>如果你認為我們處理你的資料違反了法律，可以向你所在國家或地區的資料保護監管機構投訴。</li>
+<li><b>兒童：</b>本 App 不面向 13 歲以下的兒童。在歐盟，未滿 16 歲的使用者使用需要登入或上傳照片的功能時，應取得父母或監護人的同意。</li>
+<li><b>iCloud 同步：</b>「豆罐 Pro 終身版」的 iCloud 同步資料儲存在你自己的 iCloud 中，我們無法訪問。</li>
+<li><b>AI 結果舉報：</b>你在 AI 風格化結果上點「舉報此結果」時，我們會儲存舉報原因、可選的補充說明、對應的生成任務編號、帳號和裝置標識以及舉報時間，用於稽核 AI 生成內容、處理違規情況。我們不會因此另外儲存圖片本身。舉報記錄只保留到稽核處理所需的時間；刪除帳號時，與帳號關聯的舉報記錄也會刪除。</li>
+</ul>
+</section>
+
+<section>
+<h2>12. 政策更新</h2>
+<p>如果本政策有變化，我們會在本頁面更新，並修改頁面上的日期。</p>
+</section>
+
+<section>
+<h2>13. 聯絡我們</h2>
+<p>對本政策或你的資料有疑問，請發郵件到 <a href="mailto:zonezs123@gmail.com">zonezs123@gmail.com</a>。</p>
+</section>
+
+<nav class="links">
+<a href="terms.html">使用者協議</a>
+<a href="support.html">幫助與支援</a>
+</nav>
+<footer>© 2026 Zz</footer>
+</div>
+</body>
+</html>

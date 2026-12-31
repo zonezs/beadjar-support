@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Beadjar Politique de confidentialité</title>
+<style>
+:root{--bg:#FFF8E1;--card:#FFFFFF;--ink:#3F0D3C;--ink2:#7B5E74;--ink3:#B8A3B0;--accent:#9A4ACF;--accentSoft:#EFE0FA;--chip:#FBF0D2;--line:rgba(63,13,60,.08)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Yuanti SC","PingFang SC","Hiragino Sans","Hiragino Kaku Gothic ProN","Apple SD Gothic Neo",-apple-system,"Hiragino Sans GB","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.8;-webkit-font-smoothing:antialiased}
+.wrap{max-width:720px;margin:0 auto;padding:20px 16px 48px}
+.hero{background:var(--card);border-radius:24px;padding:20px 18px 18px;box-shadow:0 2px 0 var(--line)}
+.beads{display:flex;gap:6px;margin-bottom:10px}
+.beads i{width:14px;height:14px;border-radius:50%;display:inline-block;box-shadow:inset 0 0 0 3px rgba(255,255,255,.55),inset 0 -2px 0 rgba(0,0,0,.08)}
+h1{font-size:24px;line-height:1.3;margin:0 0 4px}
+.meta{color:var(--ink2);font-size:13px;margin:0}
+section{background:var(--card);border-radius:20px;padding:14px 16px 6px;margin-top:12px;box-shadow:0 2px 0 var(--line)}
+h2{font-size:17px;margin:0 0 6px;display:flex;align-items:center;gap:8px}
+h2::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--accent);box-shadow:inset 0 0 0 2.5px rgba(255,255,255,.6);flex:none}
+p,li{margin:0 0 10px}
+ul{padding-left:20px;margin:0 0 4px}
+a{color:var(--accent);text-decoration:none;font-weight:600}
+.faq{padding:10px 0;border-top:1px solid var(--line)}
+.faq:first-of-type{border-top:none;padding-top:2px}
+.faq b{display:block;margin-bottom:2px}
+.faq p{margin:0}
+nav.links{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:20px}
+nav.links a{background:var(--accentSoft);color:var(--accent);border-radius:999px;padding:6px 14px;font-size:14px}
+footer{text-align:center;color:var(--ink3);font-size:13px;margin-top:16px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+<div class="beads" aria-hidden="true"><i style="background:#FC7C9D"></i><i style="background:#FEDF10"></i><i style="background:#3EB4FB"></i><i style="background:#9BD63A"></i><i style="background:#9A4ACF"></i></div>
+<h1>Politique de confidentialité</h1>
+<p class="meta">Beadjar : Perles à repasser</p>
+<p class="meta">Dernière mise à jour : 31 décembre 2026</p>
+</header>
+
+<section>
+<p style="margin-top:0">Beadjar (« l’App ») est fournie par le développeur Zz. Nous collectons le moins de données possible : la plupart des fonctions marchent sans connexion, et vos modèles sont enregistrés par défaut sur votre téléphone. Cette politique explique quelles données l’App traite et à quoi elles servent.</p>
+</section>
+
+<section>
+<h2>1. Données enregistrées sur votre téléphone</h2>
+<p>Vos modèles, les photos importées, les modèles de perles générés et l’historique des modifications sont enregistrés sur votre téléphone ; notre serveur ne les conserve pas. La conversion de photos en modèles de perles, l’édition pixel par pixel, les toiles vierges, les listes de perles et l’export PDF se font sur votre téléphone.</p>
+<p>Supprimer l’App efface ces données locales (sauf les copies synchronisées avec iCloud).</p>
+<p>Si vous achetez « Beadjar Pro à vie » et activez « Synchronisation iCloud », vos modèles sont aussi enregistrés et synchronisés dans votre propre compte iCloud (base de données privée Apple CloudKit). Ces données sont stockées dans votre espace iCloud et seuls les appareils connectés au même compte Apple peuvent y accéder ; nous ne pouvons ni les consulter, ni les lire, ni les supprimer, et elles ne sont pas envoyées à notre serveur. Vous pouvez désactiver la synchronisation à tout moment dans « Réglages › Synchronisation iCloud ». Pour supprimer les copies dans iCloud, supprimez les données de Beadjar dans « Réglages › Compte Apple › iCloud › Gérer le stockage » de l’iPhone.</p>
+</section>
+
+<section>
+<h2>2. Identifiant de l’appareil et prévention des abus</h2>
+<p>Pour suivre les crédits lorsque vous n’êtes pas connecté, et pour empêcher l’obtention frauduleuse de crédits offerts et les abus du service, l’App utilise les informations suivantes :</p>
+<ul>
+<li><b>Identifiant de l’appareil : </b>Un identifiant anonyme généré à partir de l’identifierForVendor d’iOS, enregistré dans le trousseau. Il est conservé même si vous supprimez puis réinstallez l’App. Il ne contient ni votre nom, ni votre e-mail, ni votre identifiant Apple.</li>
+<li><b>Apple DeviceCheck et App Attest : </b>Utilisés pour confirmer que les requêtes proviennent d’une App et d’un appareil authentiques, et pour savoir si cet appareil a déjà reçu les crédits offerts aux nouveaux utilisateurs.</li>
+<li><b>Adresse réseau (IP) : </b>Le serveur limite la fréquence des requêtes et le nombre quotidien par IP. Lors de l’enregistrement, l’IP est transformée en empreinte (hash) avec un sel ; de plus, seul un préfixe réseau approximatif est conservé (les trois premières parties d’une adresse IPv4, ou le préfixe /48 d’une IPv6) afin de détecter les abus comme les inscriptions en masse.</li>
+</ul>
+</section>
+
+<section>
+<h2>3. Connexion avec Apple</h2>
+<p>Style IA nécessite la connexion avec Apple. Lors de la connexion, Apple nous fournit un identifiant utilisateur ; nous n’en conservons que l’empreinte et ne conservons pas votre nom. Si vous choisissez de masquer votre e-mail, nous ne pouvons pas non plus voir votre véritable adresse e-mail.</p>
+<p>Après la connexion, le serveur conserve : cet identifiant utilisateur sous forme d’empreinte, votre solde de crédits (crédits offerts et achetés), les mouvements de crédits et l’historique d’utilisation (par exemple achats, utilisations, remboursements, conversions IA réussies ou échouées et style utilisé), les identifiants d’appareil et empreintes d’IP liés au compte, ainsi que les numéros de transaction d’achat (pour éviter d’ajouter deux fois des crédits et pour traiter les remboursements).</p>
+<p>Lorsque vous n’êtes pas connecté, les crédits de cet appareil sont enregistrés sur l’identifiant d’appareil ci-dessus ; après la connexion, ils sont fusionnés avec votre compte Apple.</p>
+</section>
+
+<section>
+<h2>4. Style IA et photos</h2>
+<p>Ce n’est que lorsque vous choisissez d’utiliser Style IA que la photo sélectionnée est envoyée à notre serveur (beadjar-api.zonezs123.workers.dev, hébergé sur Cloudflare). Le serveur transmet la photo à un fournisseur tiers de services d’IA pour traitement, puis vous renvoie le résultat.</p>
+<ul>
+<li>Les photos envoyées ne sont conservées que temporairement sur le serveur et sont supprimées dès la fin de la conversion (qu’elle réussisse ou échoue).</li>
+<li>Le résultat généré est conservé sur le serveur jusqu’à ce que l’App confirme l’avoir enregistré ; si l’App ne le confirme jamais, il est supprimé automatiquement au bout de 24 heures au maximum.</li>
+<li>Le serveur enregistre le style, le modèle utilisé, la durée et la réussite ou l’échec de chaque conversion, mais pas le contenu de la photo.</li>
+</ul>
+<p>Les résultats de Style IA portent la mention « Généré par IA ». Si un résultat généré est inapproprié ou porte atteinte aux droits d’autrui, vous pouvez toucher « Signaler ce résultat » sur le résultat pour nous le signaler. Nous conservons le motif du signalement, l’identifiant de la tâche de génération, les identifiants de compte et d’appareil et l’heure du signalement afin de l’examiner, et nous ne conservons pas l’image elle-même séparément.</p>
+<p>Le traitement des données par le fournisseur tiers de services d’IA dans son service est régi par ses propres conditions et sa politique de confidentialité. N’envoyez pas de photos que vous ne souhaitez pas voir traitées par un service d’IA.</p>
+</section>
+
+<section>
+<h2>5. Achats</h2>
+<p>Les packs de crédits sont payés via les achats intégrés Apple. Apple traite le paiement et nous ne recevons jamais les données de votre carte. Le résultat de l’achat est synchronisé avec notre serveur via RevenueCat afin d’ajouter les crédits au bon compte ; si Apple approuve un remboursement, le serveur retire les crédits correspondants. RevenueCat traite les informations de transaction liées aux achats et les identifiants de compte.</p>
+<p>« Beadjar Pro à vie » est un achat unique non consommable. Apple et RevenueCat conservent l’historique de l’achat, utilisé uniquement pour confirmer que Pro est débloqué et pour restaurer les achats.</p>
+</section>
+
+<section>
+<h2>6. Publicité et suivi</h2>
+<p>L’App ne contient aucune publicité et n’intègre aucun SDK publicitaire. L’App ne demande pas l’autorisation de suivi et ne vous suit pas d’une app ou d’un site à l’autre.</p>
+</section>
+
+<section>
+<h2>7. Notifications</h2>
+<p>Le rappel quotidien du « modèle du jour » et le rappel « génération terminée » nécessitent votre autorisation pour les notifications. Vous pouvez les désactiver à tout moment dans les Réglages du système ou dans les réglages de l’App.</p>
+<ul>
+<li>Le rappel quotidien du « modèle du jour » est programmé localement sur votre téléphone.</li>
+<li>Style IA est généré en arrière-plan, et l’App vous prévient quand c’est terminé. Pour pouvoir vous prévenir même lorsque l’App est en arrière-plan, l’App envoie un jeton de notification push Apple (jeton APNs) à notre serveur, où il est conservé en lien avec votre compte et l’identifiant de l’appareil. Pour l’instant, les rappels de fin en arrière-plan sont envoyés sous forme de notifications locales sur le téléphone ; une fois les notifications push Apple activées, le serveur utilisera ce jeton pour envoyer les notifications de fin.</li>
+</ul>
+</section>
+
+<section>
+<h2>8. Partage des données</h2>
+<p>Nous ne vendons pas vos données. Les données ne sont transmises qu’aux prestataires nécessaires au fonctionnement des fonctions (Cloudflare, le fournisseur tiers de services d’IA, RevenueCat et Apple), ou lorsque la loi l’exige.</p>
+</section>
+
+<section>
+<h2>9. Suppression du compte et des données</h2>
+<p>Vous pouvez supprimer votre compte dans l’App, sous « Réglages › Compte ». Après la suppression, le compte, l’identifiant utilisateur Apple sous forme d’empreinte, le solde de crédits, les mouvements de crédits et l’historique d’utilisation, ainsi que les liens entre le compte, les appareils et les IP, sont définitivement supprimés du serveur et ne peuvent pas être récupérés. Les modèles sur votre téléphone et les copies synchronisées dans votre iCloud ne sont pas touchés.</p>
+<p>Pour empêcher de recevoir à nouveau les crédits offerts aux nouveaux utilisateurs en supprimant un compte puis en se réinscrivant, le serveur conserve une indication que cet appareil a déjà reçu les crédits offerts (ainsi qu’une indication correspondante dans DeviceCheck). Cette indication ne contient aucune information permettant de vous identifier.</p>
+</section>
+
+<section>
+<h2>10. Enfants</h2>
+<p>L’App ne demande pas d’informations personnelles comme votre nom et ne collecte pas sciemment d’informations personnelles d’enfants. Les mineurs doivent obtenir l’accord d’un parent ou tuteur avant d’acheter des crédits.</p>
+</section>
+
+<section>
+<h2>11. Utilisateurs de l’Espace économique européen, du Royaume-Uni et de la Suisse</h2>
+<p>Si vous vous trouvez dans l’Espace économique européen, au Royaume-Uni ou en Suisse, les informations suivantes s’appliquent également à vous, en plus des autres sections de cette politique.</p>
+<ul>
+<li><b>Responsable du traitement : </b>Le responsable des données personnelles de l’App est le développeur Zz. Pour toute question ou demande relative à la confidentialité, écrivez à <a href="mailto:zonezs123@gmail.com">zonezs123@gmail.com</a>.</li>
+<li><b>Bases juridiques du traitement : </b>Les achats et les crédits (y compris l’historique des achats, le solde de crédits et les mouvements de crédits) sont traités pour exécuter notre accord avec vous concernant les achats et l’utilisation ; les contrôles de prévention des abus, comme l’identifiant de l’appareil, DeviceCheck, App Attest et les empreintes d’IP, reposent sur notre intérêt légitime à empêcher l’obtention frauduleuse de crédits offerts et à protéger la sécurité du service ; Style IA n’envoie la photo que vous choisissez qu’après votre accord, et vous pouvez refuser sans que cela affecte les autres fonctions.</li>
+<li><b>Transferts internationaux : </b>Notre serveur, l’infrastructure cloud et le fournisseur tiers de services d’IA peuvent être situés en dehors de votre pays ou région. Lorsque des données y sont transférées, nous nous appuyons sur les garanties appropriées fournies par les prestataires (comme les clauses contractuelles types de la Commission européenne ou une décision d’adéquation) pour protéger vos données.</li>
+<li><b>Durée de conservation : </b>Les photos envoyées sont supprimées dès la fin de la conversion, et les résultats générés sont conservés 24 heures au maximum ; les données de compte et de crédits sont conservées jusqu’à la suppression de votre compte ; les indicateurs d’appareil nécessaires à la prévention des abus sont conservés après la suppression du compte, mais ne contiennent aucune information permettant de vous identifier. La conservation des signalements est décrite ci-dessous.</li>
+<li><b>Vos droits : </b>Vous pouvez demander l’accès à vos données personnelles ou leur rectification, demander leur suppression (vous pouvez supprimer votre compte dans l’App sous « Réglages › Compte », ou nous écrire), demander la limitation du traitement, ou demander à recevoir les données que vous avez fournies dans un format portable ; vous pouvez vous opposer au traitement fondé sur des intérêts légitimes. Nous répondrons dans les délais prévus par la loi.</li>
+<li><b>Réclamations : </b>Si vous estimez que notre traitement de vos données enfreint la loi, vous pouvez introduire une réclamation auprès de l’autorité de protection des données de votre pays ou région.</li>
+<li><b>Enfants : </b>L’App ne s’adresse pas aux enfants de moins de 13 ans. Dans l’UE, les utilisateurs de moins de 16 ans doivent obtenir le consentement d’un parent ou tuteur avant d’utiliser les fonctions qui nécessitent une connexion ou l’envoi de photos.</li>
+<li><b>Synchronisation iCloud : </b>Les données de synchronisation iCloud de « Beadjar Pro à vie » sont stockées dans votre propre iCloud, et nous ne pouvons pas y accéder.</li>
+<li><b>Signalement des résultats IA : </b>Lorsque vous touchez « Signaler ce résultat » sur un résultat de Style IA, nous conservons le motif du signalement, les précisions facultatives, l’identifiant de la tâche de génération correspondante, les identifiants de compte et d’appareil et l’heure du signalement, afin d’examiner le contenu généré par IA et de traiter les violations. Nous ne conservons pas l’image elle-même séparément pour cela. Les signalements ne sont conservés que le temps nécessaire à leur examen ; lorsque vous supprimez votre compte, les signalements liés au compte sont également supprimés.</li>
+</ul>
+</section>
+
+<section>
+<h2>12. Modifications de cette politique</h2>
+<p>Si cette politique change, nous mettrons cette page à jour et modifierons la date qui y figure.</p>
+</section>
+
+<section>
+<h2>13. Nous contacter</h2>
+<p>Pour toute question sur cette politique ou sur vos données, écrivez-nous à <a href="mailto:zonezs123@gmail.com">zonezs123@gmail.com</a>.</p>
+</section>
+
+<nav class="links">
+<a href="terms.html">Conditions d’utilisation</a>
+<a href="support.html">Aide et assistance</a>
+</nav>
+<footer>© 2026 Zz</footer>
+</div>
+</body>
+</html>

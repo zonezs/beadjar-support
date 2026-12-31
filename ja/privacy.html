@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Beadjar プライバシーポリシー</title>
+<style>
+:root{--bg:#FFF8E1;--card:#FFFFFF;--ink:#3F0D3C;--ink2:#7B5E74;--ink3:#B8A3B0;--accent:#9A4ACF;--accentSoft:#EFE0FA;--chip:#FBF0D2;--line:rgba(63,13,60,.08)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Yuanti SC","PingFang SC","Hiragino Sans","Hiragino Kaku Gothic ProN","Apple SD Gothic Neo",-apple-system,"Hiragino Sans GB","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.8;-webkit-font-smoothing:antialiased}
+.wrap{max-width:720px;margin:0 auto;padding:20px 16px 48px}
+.hero{background:var(--card);border-radius:24px;padding:20px 18px 18px;box-shadow:0 2px 0 var(--line)}
+.beads{display:flex;gap:6px;margin-bottom:10px}
+.beads i{width:14px;height:14px;border-radius:50%;display:inline-block;box-shadow:inset 0 0 0 3px rgba(255,255,255,.55),inset 0 -2px 0 rgba(0,0,0,.08)}
+h1{font-size:24px;line-height:1.3;margin:0 0 4px}
+.meta{color:var(--ink2);font-size:13px;margin:0}
+section{background:var(--card);border-radius:20px;padding:14px 16px 6px;margin-top:12px;box-shadow:0 2px 0 var(--line)}
+h2{font-size:17px;margin:0 0 6px;display:flex;align-items:center;gap:8px}
+h2::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--accent);box-shadow:inset 0 0 0 2.5px rgba(255,255,255,.6);flex:none}
+p,li{margin:0 0 10px}
+ul{padding-left:20px;margin:0 0 4px}
+a{color:var(--accent);text-decoration:none;font-weight:600}
+.faq{padding:10px 0;border-top:1px solid var(--line)}
+.faq:first-of-type{border-top:none;padding-top:2px}
+.faq b{display:block;margin-bottom:2px}
+.faq p{margin:0}
+nav.links{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:20px}
+nav.links a{background:var(--accentSoft);color:var(--accent);border-radius:999px;padding:6px 14px;font-size:14px}
+footer{text-align:center;color:var(--ink3);font-size:13px;margin-top:16px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+<div class="beads" aria-hidden="true"><i style="background:#FC7C9D"></i><i style="background:#FEDF10"></i><i style="background:#3EB4FB"></i><i style="background:#9BD63A"></i><i style="background:#9A4ACF"></i></div>
+<h1>プライバシーポリシー</h1>
+<p class="meta">Beadjar: アイロンビーズ図案作成</p>
+<p class="meta">最終更新日：2026 年 12 月 31 日</p>
+</header>
+
+<section>
+<p style="margin-top:0">Beadjar（以下「本アプリ」）は開発者 Zz が提供します。収集するデータはできるだけ少なくしています。ほとんどの機能はログインなしで使え、作品は標準ではお使いの iPhone にのみ保存されます。本ポリシーでは、本アプリがどのデータを扱い、何に使うかを説明します。</p>
+</section>
+
+<section>
+<h2>1. iPhone に保存されるデータ</h2>
+<p>作品、読み込んだ写真、作成したアイロンビーズ図案、編集履歴はお使いの iPhone に保存され、当社のサーバーには保存されません。写真からアイロンビーズ図案への変換、ドット編集、空白キャンバス、ビーズの数リスト、PDF 書き出しはすべて iPhone 内で行われます。</p>
+<p>アプリを削除すると、これらのローカルデータは消去されます（iCloud に同期されたコピーを除く）。</p>
+<p>「Beadjar Pro ライフタイム」を購入して「iCloud 同期」をオンにすると、作品はご自身の iCloud アカウント（Apple CloudKit のプライベートデータベース）にも同期して保存されます。このデータはお客様の iCloud ストレージに保存され、同じ Apple アカウントでサインインしているデバイスからのみアクセスできます。当社が閲覧、読み取り、削除することはできず、当社のサーバーにアップロードされることもありません。同期は「設定 › iCloud 同期」でいつでもオフにできます。iCloud 内のコピーを削除するには、iPhone の「設定 › Apple アカウント › iCloud › ストレージを管理」でBeadjarのデータを削除してください。</p>
+</section>
+
+<section>
+<h2>2. デバイス識別子と不正利用の防止</h2>
+<p>サインインしていないときのクレジットを記録し、プレゼントクレジットの不正取得やサービスの悪用を防ぐため、本アプリは次の情報を使用します。</p>
+<ul>
+<li><b>デバイス識別子：</b>iOS の identifierForVendor をもとに生成した匿名の識別子で、キーチェーンに保存されます。アプリを削除して再インストールしても残ります。氏名、メールアドレス、Apple ID は含まれません。</li>
+<li><b>Apple DeviceCheck と App Attest：</b>リクエストが正規のアプリとデバイスから送られたことを確認し、このデバイスが新規ユーザー向けプレゼントクレジットをすでに受け取ったかどうかを判断するために使用します。</li>
+<li><b>ネットワークアドレス（IP）：</b>サーバーは IP ごとにリクエストの頻度と 1 日の回数を制限します。保存時に IP はソルト付きでハッシュ化され、さらに不正な大量登録などを見つけるために大まかなネットワークプレフィックス（IPv4 は先頭 3 ブロック、IPv6 は /48 プレフィックス）だけを保持します。</li>
+</ul>
+</section>
+
+<section>
+<h2>3. Apple でサインイン</h2>
+<p>「AI スタイル化」を使うには Apple でサインインする必要があります。サインインすると Apple からユーザー識別子が提供されますが、当社はそのハッシュ値だけを保存し、氏名は保存しません。メールを非公開にすることを選んだ場合、当社が実際のメールアドレスを知ることもありません。</p>
+<p>サインイン後、サーバーは次の情報を保存します。ハッシュ化したユーザー識別子、クレジット残高（プレゼント分と購入分）、クレジットの増減と利用履歴（購入、消費、返金、AI 変換の成功・失敗と使用したスタイルなど）、アカウントに紐づくデバイス識別子と IP ハッシュ、購入の取引番号（クレジットの二重付与防止と返金処理のため）。</p>
+<p>サインインしていないときは、このデバイスのクレジットは上記のデバイス識別子に記録されます。サインインすると、Apple アカウントにまとめられます。</p>
+</section>
+
+<section>
+<h2>4. AI スタイル化と写真</h2>
+<p>お客様が自分で「AI スタイル化」を使ったときだけ、選んだ写真が当社のサーバー（beadjar-api.zonezs123.workers.dev、Cloudflare 上で運用）にアップロードされます。サーバーは写真を第三者の AI サービス提供者に渡して処理し、生成結果をお返しします。</p>
+<ul>
+<li>アップロードされた写真はサーバーに一時的に置かれるだけで、変換が終わる（成功・失敗を問わず）とすぐに削除されます。</li>
+<li>生成結果はアプリが保存を確認するまでサーバーに保存されます。アプリが確認しない場合でも、最長 24 時間後に自動で削除されます。</li>
+<li>サーバーは変換ごとのスタイル、使用したモデル、所要時間、成功か失敗かを記録しますが、写真の内容は記録しません。</li>
+</ul>
+<p>AI スタイル化の結果には「AI 生成」と表示されます。生成結果が不適切、または他の人の権利を侵害している場合は、結果の「この結果を報告」をタップしてお知らせください。審査のために、報告理由、生成ジョブ ID、アカウントとデバイスの識別子、報告日時を保存しますが、画像そのものを別に保存することはありません。</p>
+<p>第三者の AI サービス提供者によるサービス内のデータの取り扱いは、その提供者の規約とプライバシーポリシーに従います。AI サービスに処理されたくない写真はアップロードしないでください。</p>
+</section>
+
+<section>
+<h2>5. 購入</h2>
+<p>クレジットパックは Apple のアプリ内課金で支払われ、支払いは Apple が処理するため、当社がカード情報を受け取ることはありません。購入結果は RevenueCat を通じて当社のサーバーに同期され、該当するアカウントにクレジットが追加されます。Apple が返金を承認した場合、サーバーは対応するクレジットを差し引きます。RevenueCat は購入に関する取引情報とアカウント識別子を処理します。</p>
+<p>「Beadjar Pro ライフタイム」は一度だけ購入する非消費型の購入です。購入記録は Apple と RevenueCat が保持し、Pro がアンロックされていることの確認と購入の復元にのみ使用されます。</p>
+</section>
+
+<section>
+<h2>6. 広告とトラッキング</h2>
+<p>アプリ内に広告はなく、広告 SDK も組み込んでいません。本アプリはトラッキングの許可を求めることはなく、ほかのアプリやウェブサイトをまたいでお客様を追跡することもありません。</p>
+</section>
+
+<section>
+<h2>7. 通知</h2>
+<p>「今日のビーズ図案」の毎日の通知と「生成完了」の通知には、通知の許可が必要です。システム設定またはアプリの設定でいつでもオフにできます。</p>
+<ul>
+<li>「今日のビーズ図案」の毎日の通知は iPhone 内でスケジュールされます。</li>
+<li>AI スタイル化はバックグラウンドで生成され、完了するとアプリがお知らせします。アプリがバックグラウンドにあるときもお知らせできるよう、アプリは Apple のプッシュトークン（APNs token）を当社のサーバーに送信し、アカウントとデバイス識別子に紐づけて保存します。現在、バックグラウンドでの完了通知は iPhone のローカル通知で送られます。Apple プッシュを有効にした後は、サーバーがこのトークンを使って完了通知を送ります。</li>
+</ul>
+</section>
+
+<section>
+<h2>8. データの共有</h2>
+<p>当社はお客様のデータを販売しません。データは機能の提供に必要なサービス提供者（Cloudflare、第三者の AI サービス提供者、RevenueCat、Apple）にのみ、または法律で求められた場合にのみ提供されます。</p>
+</section>
+
+<section>
+<h2>9. アカウントとデータの削除</h2>
+<p>アプリの「設定 › アカウント」からアカウントを削除できます。削除すると、サーバー上のアカウント、ハッシュ化された Apple ユーザー識別子、クレジット残高、クレジットの変動と利用履歴、アカウントとデバイスおよび IP の関連付けが完全に削除され、復元できません。iPhone 上の作品と iCloud 内の同期コピーには影響しません。</p>
+<p>「アカウントを削除して再登録する」ことで新規ユーザー向けプレゼントクレジットを繰り返し受け取ることを防ぐため、サーバーはこのデバイスが「プレゼントクレジットを受け取り済み」であるという記録（および DeviceCheck 内の同様の記録）を保持します。この記録にお客様を特定できる情報は含まれません。</p>
+</section>
+
+<section>
+<h2>10. お子様について</h2>
+<p>本アプリは氏名などの個人情報の入力を求めず、お子様の個人情報を意図的に収集することもありません。未成年の方がクレジットを購入する場合は、保護者の同意を得てください。</p>
+</section>
+
+<section>
+<h2>11. 欧州経済領域、英国、スイスのユーザー</h2>
+<p>欧州経済領域、英国、またはスイスにお住まいの場合、本ポリシーの他の条項に加えて、以下の説明も適用されます。</p>
+<ul>
+<li><b>データ管理者：</b>本アプリの個人データの管理者は開発者 Zz です。プライバシーに関する質問や請求は、次のメールアドレスまでお願いします：<a href="mailto:zonezs123@gmail.com">zonezs123@gmail.com</a>。</li>
+<li><b>処理の法的根拠：</b>購入とクレジット（購入記録、クレジット残高、変動記録を含む）の処理は、購入と利用に関するお客様との取り決めを履行するために行います。デバイス識別子、DeviceCheck、App Attest、IP ハッシュなどの不正利用防止の確認は、贈呈クレジットの不正取得を防ぎ、サービスの安全を守るという当社の正当な利益に基づきます。AI スタイル化は、お客様が同意した場合にのみ選択した写真をアップロードします。同意しなくても、他の機能の利用には影響しません。</li>
+<li><b>国外への移転：</b>当社のサーバー、クラウドインフラ、第三者 AI サービス提供者は、お客様の国または地域の外にある場合があります。データがそれらへ移転される際は、サービス提供者が用意する適切な保護措置（欧州委員会の標準契約条項や十分性認定など）に依拠してお客様のデータを保護します。</li>
+<li><b>保存期間：</b>アップロードされた写真は変換終了後すぐに削除され、生成結果は最長 24 時間保存されます。アカウントとクレジットの記録は、アカウントを削除するまで保存されます。不正利用防止に必要なデバイスの記録はアカウント削除後も保持されますが、お客様を特定する情報は含まれません。報告記録の保存については下記をご覧ください。</li>
+<li><b>お客様の権利：</b>個人データへのアクセスや訂正、削除（アプリの「設定 › アカウント」でアカウントを削除するか、メールでご連絡ください）、処理の制限を求めることができ、提供したデータを持ち運び可能な形式で受け取ることもできます。正当な利益に基づく処理には異議を申し立てることができます。法律で定められた期間内に回答します。</li>
+<li><b>苦情：</b>当社によるお客様のデータの処理が法律に違反していると考える場合は、お住まいの国または地域のデータ保護監督機関に苦情を申し立てることができます。</li>
+<li><b>お子様について：</b>本アプリは 13 歳未満の子どもを対象としていません。EU では、16 歳未満のユーザーがログインや写真のアップロードを必要とする機能を使う場合、保護者の同意を得る必要があります。</li>
+<li><b>iCloud 同期：</b>「Beadjar Pro ライフタイム」の iCloud 同期データはお客様ご自身の iCloud に保存され、当社はアクセスできません。</li>
+<li><b>AI 結果の報告：</b>AI スタイル化の結果で「この結果を報告」をタップすると、AI 生成コンテンツの審査と違反への対応のため、報告理由、任意の補足説明、対応する生成ジョブ ID、アカウントとデバイスの識別子、報告日時を保存します。そのために画像そのものを別に保存することはありません。報告記録は審査に必要な期間のみ保持され、アカウントを削除すると、アカウントに紐づく報告記録も削除されます。</li>
+</ul>
+</section>
+
+<section>
+<h2>12. ポリシーの変更</h2>
+<p>本ポリシーに変更がある場合は、このページを更新し、ページ上の日付を変更します。</p>
+</section>
+
+<section>
+<h2>13. お問い合わせ</h2>
+<p>本ポリシーやお客様のデータについてご質問がある場合は、次のメールアドレスまでご連絡ください：<a href="mailto:zonezs123@gmail.com">zonezs123@gmail.com</a>。</p>
+</section>
+
+<nav class="links">
+<a href="terms.html">利用規約</a>
+<a href="support.html">ヘルプとサポート</a>
+</nav>
+<footer>© 2026 Zz</footer>
+</div>
+</body>
+</html>

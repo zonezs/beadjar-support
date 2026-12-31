@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Beadjar Privacy Policy</title>
+<style>
+:root{--bg:#FFF8E1;--card:#FFFFFF;--ink:#3F0D3C;--ink2:#7B5E74;--ink3:#B8A3B0;--accent:#9A4ACF;--accentSoft:#EFE0FA;--chip:#FBF0D2;--line:rgba(63,13,60,.08)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Yuanti SC","PingFang SC","Hiragino Sans","Hiragino Kaku Gothic ProN","Apple SD Gothic Neo",-apple-system,"Hiragino Sans GB","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.8;-webkit-font-smoothing:antialiased}
+.wrap{max-width:720px;margin:0 auto;padding:20px 16px 48px}
+.hero{background:var(--card);border-radius:24px;padding:20px 18px 18px;box-shadow:0 2px 0 var(--line)}
+.beads{display:flex;gap:6px;margin-bottom:10px}
+.beads i{width:14px;height:14px;border-radius:50%;display:inline-block;box-shadow:inset 0 0 0 3px rgba(255,255,255,.55),inset 0 -2px 0 rgba(0,0,0,.08)}
+h1{font-size:24px;line-height:1.3;margin:0 0 4px}
+.meta{color:var(--ink2);font-size:13px;margin:0}
+section{background:var(--card);border-radius:20px;padding:14px 16px 6px;margin-top:12px;box-shadow:0 2px 0 var(--line)}
+h2{font-size:17px;margin:0 0 6px;display:flex;align-items:center;gap:8px}
+h2::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--accent);box-shadow:inset 0 0 0 2.5px rgba(255,255,255,.6);flex:none}
+p,li{margin:0 0 10px}
+ul{padding-left:20px;margin:0 0 4px}
+a{color:var(--accent);text-decoration:none;font-weight:600}
+.faq{padding:10px 0;border-top:1px solid var(--line)}
+.faq:first-of-type{border-top:none;padding-top:2px}
+.faq b{display:block;margin-bottom:2px}
+.faq p{margin:0}
+nav.links{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:20px}
+nav.links a{background:var(--accentSoft);color:var(--accent);border-radius:999px;padding:6px 14px;font-size:14px}
+footer{text-align:center;color:var(--ink3);font-size:13px;margin-top:16px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+<div class="beads" aria-hidden="true"><i style="background:#FC7C9D"></i><i style="background:#FEDF10"></i><i style="background:#3EB4FB"></i><i style="background:#9BD63A"></i><i style="background:#9A4ACF"></i></div>
+<h1>Privacy Policy</h1>
+<p class="meta">Beadjar - Bead Pattern Maker</p>
+<p class="meta">Last updated: December 31, 2026</p>
+</header>
+
+<section>
+<p style="margin-top:0">Beadjar ("the App") is provided by the developer Zz. We collect as little data as possible: most features work without signing in, and your patterns are stored on your phone by default. This policy explains what data the App handles and what it is used for.</p>
+</section>
+
+<section>
+<h2>1. Data stored on your phone</h2>
+<p>Your patterns, imported photos, generated bead patterns and editing history are stored on your phone; our server does not keep them. Turning photos into bead patterns, pixel editing, blank canvases, bead lists and PDF export all happen on your phone.</p>
+<p>Deleting the App removes this local data (except copies synced to iCloud).</p>
+<p>If you buy "Beadjar Pro Lifetime" and turn on "iCloud Sync", your patterns are also synced to your own iCloud account (Apple CloudKit private database). This data is stored in your iCloud storage and can only be accessed by devices signed in to the same Apple account; we cannot view, read or delete it, and it is not uploaded to our server. You can turn sync off at any time under "Settings › iCloud Sync". To delete the copies in iCloud, delete Beadjar's data in the iPhone's "Settings › Apple Account › iCloud › Manage Storage".</p>
+</section>
+
+<section>
+<h2>2. Device identifier and abuse prevention</h2>
+<p>To keep track of credits when you are not signed in, and to prevent farming of free credits and abuse of the service, the App uses the following information:</p>
+<ul>
+<li><b>Device identifier: </b>An anonymous identifier derived from the iOS identifierForVendor, stored in the Keychain. It remains after you delete and reinstall the App. It does not contain your name, email or Apple ID.</li>
+<li><b>Apple DeviceCheck and App Attest: </b>Used to confirm that requests come from a genuine App and device, and to tell whether this device has already received the new-user credits.</li>
+<li><b>Network address (IP): </b>The server limits request frequency and daily counts by IP. Stored IPs are salted and hashed; in addition, only a rough network prefix is kept (the first three parts of an IPv4 address, or the /48 prefix of an IPv6 address) to detect abuse such as bulk registrations.</li>
+</ul>
+</section>
+
+<section>
+<h2>3. Sign in with Apple</h2>
+<p>AI Stylize requires Sign in with Apple. When you sign in, Apple gives us a user identifier; we store only its hash and do not store your name. If you choose to hide your email, we cannot see your real email address either.</p>
+<p>After you sign in, the server stores: this hashed user identifier, your credit balance (free and purchased credits), credit changes and usage records (for example purchases, spending, refunds, successful or failed AI conversions and the style used), the device identifiers and IP hashes linked to the account, and purchase transaction IDs (used to prevent credits being added twice and to handle refunds).</p>
+<p>When you are not signed in, credits on this device are recorded against the device identifier above; after you sign in, they are merged into your Apple account.</p>
+</section>
+
+<section>
+<h2>4. AI Stylize and photos</h2>
+<p>Only when you choose to use AI Stylize is the selected photo uploaded to our server (beadjar-api.zonezs123.workers.dev, hosted on Cloudflare). The server passes the photo to a third-party AI service provider for processing and returns the result to you.</p>
+<ul>
+<li>Uploaded photos are only held temporarily on the server and are deleted as soon as the conversion finishes (whether it succeeds or fails).</li>
+<li>The generated result is kept on the server until the App confirms it has saved it; if the App never confirms, it is deleted automatically after at most 24 hours.</li>
+<li>The server records the style, model used, duration and success or failure of each conversion, but not the content of the photo.</li>
+</ul>
+<p>AI Stylize results are labeled "AI generated". If a generated result is inappropriate or infringes someone else's rights, you can tap "Report this result" on the result to tell us. We store the report reason, the generation job ID, the account and device identifiers and the time of the report to review it, and we do not separately store the image itself.</p>
+<p>The third-party AI service provider handles data in its service under its own terms and privacy policy. Please do not upload photos you do not want processed by an AI service.</p>
+</section>
+
+<section>
+<h2>5. Purchases</h2>
+<p>Credit packs are paid for through Apple In-App Purchase. Apple handles the payment, and we never receive your card details. Purchase results are synced to our server through RevenueCat so credits can be added to the right account; if Apple approves a refund, the server deducts the corresponding credits. RevenueCat processes purchase-related transaction information and account identifiers.</p>
+<p>"Beadjar Pro Lifetime" is a one-time, non-consumable purchase. Apple and RevenueCat keep the purchase record, which is used only to confirm that Pro is unlocked and to restore purchases.</p>
+</section>
+
+<section>
+<h2>6. Ads and tracking</h2>
+<p>There are no ads in the App, and no advertising SDK is included. The App does not ask for tracking permission and does not track you across apps or websites.</p>
+</section>
+
+<section>
+<h2>7. Notifications</h2>
+<p>The daily "Today's board" reminder and the "generation finished" reminder both need your permission for notifications. You can turn them off at any time in the system Settings or in the App's settings.</p>
+<ul>
+<li>The daily "Today's board" reminder is scheduled locally on your phone.</li>
+<li>AI Stylize runs in the background, and the App lets you know when it is done. So that you can be notified even when the App is in the background, the App sends an Apple push token (APNs token) to our server, where it is stored linked to your account and device identifier. For now, background completion reminders are sent as local notifications on your phone; once Apple push is enabled, the server will use this token to send completion notifications.</li>
+</ul>
+</section>
+
+<section>
+<h2>8. Data sharing</h2>
+<p>We do not sell your data. Data is shared only with the service providers needed to run the features (Cloudflare, the third-party AI service provider, RevenueCat and Apple), or when required by law.</p>
+</section>
+
+<section>
+<h2>9. Deleting your account and data</h2>
+<p>You can delete your account in the App under "Settings › Account". After deletion, the account, the hashed Apple user identifier, the credit balance, credit changes and usage records, and the links between the account, devices and IPs are permanently deleted from the server and cannot be recovered. Patterns on your phone and the synced copies in your iCloud are not affected.</p>
+<p>To prevent people from claiming the new-user credits again by deleting an account and signing up again, the server keeps a flag that this device has already received the free credits (and a corresponding flag in DeviceCheck). This flag does not contain information that identifies you.</p>
+</section>
+
+<section>
+<h2>10. Children</h2>
+<p>The App does not ask for personal information such as your name, and does not knowingly collect children's personal information. Minors should get a parent or guardian's consent before buying credits.</p>
+</section>
+
+<section>
+<h2>11. Users in the European Economic Area, the United Kingdom and Switzerland</h2>
+<p>If you are in the European Economic Area, the United Kingdom or Switzerland, the following also applies to you, in addition to the other sections of this policy.</p>
+<ul>
+<li><b>Data controller: </b>The controller of personal data in the App is the developer Zz. For privacy questions or requests, please email <a href="mailto:zonezs123@gmail.com">zonezs123@gmail.com</a>.</li>
+<li><b>Legal bases for processing: </b>Purchases and credits (including purchase records, credit balance and credit changes) are processed to perform our agreement with you on purchases and use; abuse-prevention checks such as the device identifier, DeviceCheck, App Attest and IP hashes are based on our legitimate interest in preventing farming of free credits and protecting the security of the service; AI Stylize uploads the photo you choose only after you agree, and you can decline without affecting the other features.</li>
+<li><b>International transfers: </b>Our server, cloud infrastructure and the third-party AI service provider may be located outside your country or region. When data is transferred there, we rely on appropriate safeguards provided by the service providers (such as the European Commission's standard contractual clauses or an adequacy decision) to protect your data.</li>
+<li><b>Retention: </b>Uploaded photos are deleted as soon as the conversion finishes, and generated results are kept for at most 24 hours; account and credit records are kept until you delete your account; device flags needed for abuse prevention are kept after account deletion, but do not contain information that identifies you. Retention of reports is described below.</li>
+<li><b>Your rights: </b>You can ask to access or correct your personal data, ask for deletion (you can delete your account in the App under "Settings › Account", or email us), ask for restriction of processing, or ask to receive the data you provided in a portable format; you can object to processing based on legitimate interests. We will reply within the time limits required by law.</li>
+<li><b>Complaints: </b>If you believe our processing of your data violates the law, you can lodge a complaint with the data protection authority in your country or region.</li>
+<li><b>Children: </b>The App is not directed at children under 13. In the EU, users under 16 should get a parent or guardian's consent before using features that require signing in or uploading photos.</li>
+<li><b>iCloud Sync: </b>iCloud Sync data for "Beadjar Pro Lifetime" is stored in your own iCloud, and we cannot access it.</li>
+<li><b>Reporting AI results: </b>When you tap "Report this result" on an AI Stylize result, we store the report reason, optional additional details, the corresponding generation job ID, the account and device identifiers and the time of the report, to review AI-generated content and handle violations. We do not separately store the image itself for this. Report records are kept only as long as needed for review; when you delete your account, reports linked to the account are deleted too.</li>
+</ul>
+</section>
+
+<section>
+<h2>12. Changes to this policy</h2>
+<p>If this policy changes, we will update this page and change the date shown on it.</p>
+</section>
+
+<section>
+<h2>13. Contact us</h2>
+<p>If you have questions about this policy or your data, please email <a href="mailto:zonezs123@gmail.com">zonezs123@gmail.com</a>.</p>
+</section>
+
+<nav class="links">
+<a href="terms.html">Terms of Use</a>
+<a href="support.html">Help & Support</a>
+</nav>
+<footer>© 2026 Zz</footer>
+</div>
+</body>
+</html>
