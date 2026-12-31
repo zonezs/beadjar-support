@@ -2,67 +2,132 @@
 <html lang="zh-Hans">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>豆罐 隐私政策 · Privacy Policy</title>
-<style>body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;max-width:760px;margin:0 auto;padding:24px 18px 60px;line-height:1.75;color:#3b3028;background:#fffaf2}
-h1{font-size:26px;margin-bottom:4px}h2{font-size:19px;margin-top:32px;border-left:4px solid #f2b544;padding-left:10px}
-.meta{color:#8a7a6a;font-size:14px}a{color:#c0762a}hr{border:none;border-top:1px solid #eadfce;margin:40px 0}.en{color:#5a4d42}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>豆罐 隐私政策</title>
+<style>
+:root{--bg:#FFF8E1;--card:#FFFFFF;--ink:#3F0D3C;--ink2:#7B5E74;--ink3:#B8A3B0;--accent:#9A4ACF;--accentSoft:#EFE0FA;--chip:#FBF0D2;--line:rgba(63,13,60,.08)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Yuanti SC","PingFang SC",-apple-system,"Hiragino Sans GB","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.8;-webkit-font-smoothing:antialiased}
+.wrap{max-width:720px;margin:0 auto;padding:20px 16px 48px}
+.hero{background:var(--card);border-radius:24px;padding:20px 18px 18px;box-shadow:0 2px 0 var(--line)}
+.beads{display:flex;gap:6px;margin-bottom:10px}
+.beads i{width:14px;height:14px;border-radius:50%;display:inline-block;box-shadow:inset 0 0 0 3px rgba(255,255,255,.55),inset 0 -2px 0 rgba(0,0,0,.08)}
+h1{font-size:24px;line-height:1.3;margin:0 0 4px}
+.meta{color:var(--ink2);font-size:13px;margin:0}
+section{background:var(--card);border-radius:20px;padding:14px 16px 6px;margin-top:12px;box-shadow:0 2px 0 var(--line)}
+h2{font-size:17px;margin:0 0 6px;display:flex;align-items:center;gap:8px}
+h2::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--accent);box-shadow:inset 0 0 0 2.5px rgba(255,255,255,.6);flex:none}
+p,li{margin:0 0 10px}
+ul{padding-left:20px;margin:0 0 4px}
+a{color:var(--accent);text-decoration:none;font-weight:600}
+.faq{padding:10px 0;border-top:1px solid var(--line)}
+.faq:first-of-type{border-top:none;padding-top:2px}
+.faq b{display:block;margin-bottom:2px}
+.faq p{margin:0}
+nav.links{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:20px}
+nav.links a{background:var(--accentSoft);color:var(--accent);border-radius:999px;padding:6px 14px;font-size:14px}
+footer{text-align:center;color:var(--ink3);font-size:13px;margin-top:16px}
+</style>
 </head>
 <body>
-<h1>豆罐 隐私政策</h1>
-<p class="meta">生效日期：2026 年 12 月 31 日</p>
-<p>豆罐（拼豆图纸生成器，下称「本 App」）重视你的隐私。本 App 不需要注册或登录，也没有账号系统。下面说明本 App 会处理哪些数据、用来做什么。</p>
+<div class="wrap">
+<header class="hero">
+<div class="beads" aria-hidden="true"><i style="background:#FC7C9D"></i><i style="background:#FEDF10"></i><i style="background:#3EB4FB"></i><i style="background:#9BD63A"></i><i style="background:#9A4ACF"></i></div>
+<h1>隐私政策</h1>
+<p class="meta">豆罐 - 拼豆图纸生成器</p>
+<p class="meta">更新日期：2026 年 12 月 31 日</p>
+</header>
 
-<h2>1. 保存在你手机上的数据</h2>
-<p>你的作品、导入的照片、生成的拼豆图纸和编辑记录都保存在你的手机上。普通的「照片转拼豆图纸」、像素编辑、豆量清单、熨烫预览、PDF 导出和空白画布都在手机本地完成，照片不会上传。</p>
+<section>
+<p style="margin-top:0">豆罐（下称「本 App」）由开发者 Zz 提供。我们尽量少收集数据：不登录也能使用大部分功能，作品只保存在你的手机上。本政策说明本 App 会处理哪些数据、用来做什么。</p>
+</section>
 
-<h2>2. 匿名设备标识与积分</h2>
-<p>为了记录积分余额，本 App 会生成一个匿名设备标识（基于 iOS 的 identifierForVendor，保存在钥匙串中，删除并重新安装 App 后仍会保留）。这个标识不包含你的姓名、邮箱或 Apple ID。</p>
-<p>当你查询积分、使用积分、观看激励广告解锁或购买积分包时，本 App 会把这个匿名设备标识发送到我们的服务器（beadjar-api.zonezs123.workers.dev，运行在 Cloudflare 上）。服务器保存：该标识对应的免费积分和已购积分余额、已处理的购买交易编号（用于防止重复加积分和处理退款）、激励广告解锁记录，以及按网络地址（IP，IPv6 按 /64 网段）统计的每日次数，用来限制滥用和重复领取新用户赠送积分。服务器日志可能包含请求的处理结果（例如使用的模型、风格、成功或失败），不包含照片内容。</p>
+<section>
+<h2>1. 保存在手机上的数据</h2>
+<p>你的作品、导入的照片、生成的拼豆图纸和编辑记录都保存在你的手机上，我们的服务器不会保存它们。照片转拼豆图纸、像素编辑、空白画布、豆量清单和 PDF 导出都在手机本地完成。</p>
+<p>删除 App 会清除这些本地数据。</p>
+</section>
 
-<h2>3. AI 风格化与照片</h2>
-<p>只有当你主动使用「AI 风格化」时，所选照片才会上传到我们的服务器。服务器把照片转发给 Google 的 Gemini 图像生成服务进行处理，并把生成结果返回给你的手机。我们的服务器不会保存上传的照片或生成的图片。Google 对其服务中数据的处理遵循 Google 的相关条款和隐私政策。</p>
-<p>请不要上传你不希望交给 AI 服务处理的照片。</p>
-
-<h2>4. 购买</h2>
-<p>积分包通过 Apple App 内购买付款，付款由 Apple 处理，我们不会获得你的银行卡信息。购买记录会通过 RevenueCat 同步给我们的服务器，用于给对应的匿名设备标识增加积分；发生退款时，服务器会扣回相应积分。RevenueCat 会处理购买相关的交易信息和匿名设备标识。</p>
-
-<h2>5. 广告</h2>
-<p>本 App 使用 Google AdMob 展示激励视频广告，仅在你主动选择「看广告解锁」大尺寸图纸或 PDF 导出时播放。广告请求标记为非个性化广告（npa=1），本 App 不会弹出追踪授权请求，也不会跨 App 追踪你。为确认广告是否看完，广告服务可能会把匿名设备标识回传给我们的服务器。AdMob 可能会收集设备信息、广告交互等数据，详见 <a href="https://policies.google.com/privacy">Google 隐私政策</a>。</p>
-
-<h2>6. 通知</h2>
-<p>「今日豆板」的每日提醒是在你的手机本地安排的通知，你可以在系统设置或 App 设置中随时关闭。获取每日豆板内容时，服务器不需要你的设备标识。</p>
-
-<h2>7. 数据分享</h2>
-<p>我们不出售你的数据。数据只会提供给上述为实现功能所必需的服务方（Cloudflare、Google Gemini、RevenueCat、Google AdMob、Apple），或在法律要求时提供。</p>
-
-<h2>8. 儿童</h2>
-<p>本 App 不会有意收集儿童的个人信息，也不要求提供任何个人信息。</p>
-
-<h2>9. 数据删除</h2>
-<p>删除 App 会清除保存在手机上的作品。由于没有账号，如需查询或删除服务器上与你的匿名设备标识相关的积分记录，请通过下方邮箱联系我们。</p>
-
-<h2>10. 政策更新</h2>
-<p>如果本政策有变化，我们会在本页面更新，并修改生效日期。</p>
-
-<h2>11. 联系我们</h2>
-<p>邮箱：<a href="mailto:zonezs123@gmail.com">zonezs123@gmail.com</a></p>
-
-<hr>
-<div class="en" lang="en">
-<h1>Beadjar (豆罐) Privacy Policy</h1>
-<p class="meta">Effective: December 31, 2026</p>
-<p>Beadjar does not require registration or sign-in and has no user accounts.</p>
+<section>
+<h2>2. 设备标识与防滥用</h2>
+<p>为了记录未登录时的积分、防止刷取赠送积分和滥用服务，本 App 会使用以下信息：</p>
 <ul>
-<li><b>On-device data:</b> Your projects, imported photos and generated patterns stay on your device. Photo-to-pattern conversion, editing, bead lists, PDF export and blank canvases run locally.</li>
-<li><b>Anonymous device ID:</b> To keep your credit balance, the app uses an anonymous ID based on identifierForVendor, stored in the Keychain. It is sent to our server (hosted on Cloudflare) when checking or spending credits, recording rewarded-ad unlocks, or purchasing. The server stores credit balances, processed transaction IDs, ad-unlock records, and per-network (IP / IPv6 /64) daily counters used to limit abuse. Logs record processing results, not photo content.</li>
-<li><b>AI styling:</b> Only when you use AI styling is the selected photo uploaded to our server, which forwards it to Google's Gemini image generation service and returns the result. Our server does not store uploaded photos or generated images.</li>
-<li><b>Purchases:</b> Credit packs are sold through Apple In-App Purchase. Purchase events are synced to our server via RevenueCat to add credits; refunds deduct them.</li>
-<li><b>Ads:</b> Google AdMob rewarded ads are shown only when you choose to watch one. Requests are marked non-personalized (npa=1); the app does not ask for tracking permission or track you across apps.</li>
-<li><b>Notifications:</b> Daily board reminders are scheduled locally on your device.</li>
-<li><b>Sharing:</b> We do not sell data. Data is shared only with the service providers above as needed, or when required by law.</li>
-<li><b>Contact:</b> <a href="mailto:zonezs123@gmail.com">zonezs123@gmail.com</a></li>
+<li><b>设备标识：</b>基于 iOS 的 identifierForVendor 生成的匿名标识，保存在钥匙串中，删除并重新安装 App 后仍会保留。它不包含你的姓名、邮箱或 Apple ID。</li>
+<li><b>Apple DeviceCheck 与 App Attest：</b>用来确认请求来自真实的 App 和设备，并判断这台设备是否已经领过新用户赠送积分。</li>
+<li><b>网络地址（IP）：</b>服务器按 IP 限制请求频率和每日次数。保存时会对 IP 做加盐哈希，另外只保留粗略的网段前缀（IPv4 保留前三段，IPv6 保留 /48 前缀），用于发现批量注册等滥用行为。</li>
 </ul>
+</section>
+
+<section>
+<h2>3. 通过 Apple 登录</h2>
+<p>使用「AI 风格化」需要通过 Apple 登录。登录时 Apple 会向我们提供一个用户标识，我们只保存它的哈希值，不保存你的姓名；如果你选择隐藏邮箱，我们也拿不到你的真实邮箱。</p>
+<p>登录后，服务器会保存：这个哈希后的用户标识、积分余额（赠送积分和已购积分）、积分变动和使用记录（例如购买、消耗、退款、AI 转换成功或失败及所用风格）、与账号关联的设备标识和 IP 哈希，以及购买交易编号（用于防止重复加积分和处理退款）。</p>
+<p>未登录时，这台设备上已有的积分记录在上面的设备标识上；登录后会合并到你的 Apple 账号。</p>
+</section>
+
+<section>
+<h2>4. AI 风格化与照片</h2>
+<p>只有当你主动使用「AI 风格化」时，所选照片才会上传到我们的服务器（beadjar-api.zonezs123.workers.dev，运行在 Cloudflare 上）。服务器把照片交给 Google 的 Gemini 图像生成服务处理，再把生成结果返回给你。</p>
+<ul>
+<li>上传的照片只暂存在服务器上，转换结束（成功或失败）后立即删除。</li>
+<li>生成结果保存在服务器上，直到 App 确认已保存；如果 App 一直没有确认，最长保留 24 小时后自动删除。</li>
+<li>服务器会记录每次转换的风格、所用模型、耗时和成功或失败，不记录照片内容。</li>
+</ul>
+<p>Google 对其服务中数据的处理遵循 Google 的相关条款和隐私政策。请不要上传你不希望交给 AI 服务处理的照片。</p>
+</section>
+
+<section>
+<h2>5. 购买</h2>
+<p>积分包通过 Apple App 内购买付款，付款由 Apple 处理，我们不会获得你的银行卡信息。购买结果会通过 RevenueCat 同步给我们的服务器，用于给对应账号增加积分；Apple 批准退款后，服务器会扣回相应积分。RevenueCat 会处理购买相关的交易信息和账号标识。</p>
+</section>
+
+<section>
+<h2>6. 广告</h2>
+<p>本 App 使用 Google AdMob 展示激励视频广告，只在你主动选择「看广告解锁」大尺寸图纸或 PDF 导出时播放。广告请求标记为非个性化广告（npa=1），本 App 不会弹出追踪授权请求，也不会跨 App 追踪你。AdMob 可能会收集设备信息、广告交互等数据，详见 <a href="https://policies.google.com/privacy">Google 隐私政策</a>。</p>
+</section>
+
+<section>
+<h2>7. 通知</h2>
+<p>「今日豆板」每日提醒和「生成完成」提醒都需要你允许通知，你可以随时在系统设置或 App 设置中关闭。</p>
+<ul>
+<li>「今日豆板」每日提醒在手机本地安排。</li>
+<li>AI 风格化在后台生成，完成后 App 会提醒你。为了在 App 退到后台时也能通知你，App 会把 Apple 推送令牌（APNs token）发送到我们的服务器，与你的账号和设备标识关联保存。目前后台完成提醒由手机本地通知发出；启用 Apple 推送后，服务器会用这个令牌发送完成通知。</li>
+</ul>
+</section>
+
+<section>
+<h2>8. 数据分享</h2>
+<p>我们不出售你的数据。数据只会提供给实现功能所必需的服务方（Cloudflare、Google Gemini、RevenueCat、Google AdMob、Apple），或在法律要求时提供。</p>
+</section>
+
+<section>
+<h2>9. 删除账号与数据</h2>
+<p>你可以在 App 的「设置 › 账号」中删除账号。删除后，服务器上的账号、哈希后的 Apple 用户标识、积分余额、积分变动和使用记录、账号与设备和 IP 的关联会被永久删除，无法恢复。手机上的作品不受影响。</p>
+<p>为防止通过「删除账号再重新注册」重复领取新用户赠送积分，服务器会保留这台设备「已领取过赠送积分」的标记（以及 DeviceCheck 中的相应标记）。这个标记不包含你的身份信息。</p>
+</section>
+
+<section>
+<h2>10. 儿童</h2>
+<p>本 App 不要求提供姓名等个人信息，也不会有意收集儿童的个人信息。未成年人购买积分应取得监护人同意。</p>
+</section>
+
+<section>
+<h2>11. 政策更新</h2>
+<p>如果本政策有变化，我们会在本页面更新，并修改页面上的日期。</p>
+</section>
+
+<section>
+<h2>12. 联系我们</h2>
+<p>对本政策或你的数据有疑问，请发邮件到 【待补充：support@ 联系邮箱】。</p>
+</section>
+
+<nav class="links">
+<a href="terms.html">用户协议</a>
+<a href="support.html">帮助与支持</a>
+</nav>
+<footer>© 2026 Zz</footer>
 </div>
 </body>
 </html>
